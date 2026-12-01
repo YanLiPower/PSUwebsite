@@ -1,5 +1,5 @@
 ---
-title: "Quantum and Intelligent Energy Systems Lab"
+title: "Quantum and Intelligent Energy Systems Laboratory"
 subtitle: "Advancing dynamical systems through quantum computing, artificial intelligence, and cyber-physical security."
 format:
   html:

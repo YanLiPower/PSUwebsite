@@ -8,7 +8,7 @@ project:
     - literature/**/*.pdf
 
 website:
-  title: "Quantum and Intelligent Energy Systems Lab"
+  title: "Quantum and Intelligent Energy Systems Laboratory"
   description: "Advancing dynamical systems through quantum computing, artificial intelligence, and cyber-physical security"
   search: false
   navbar:
